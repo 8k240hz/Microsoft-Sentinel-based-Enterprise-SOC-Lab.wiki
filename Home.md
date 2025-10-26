@@ -886,8 +886,6 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 
 **Project Maintainer:** Ashik A S
 
-- **Email**: [mail2ashikas@gmail.com](mailto:mail2ashikas@gmail.com)
-- **LinkedIn**: [linkedin.com/in/ashikahameds](https://linkedin.com/in/ashikahameds)
 - **GitHub**: [github.com/8k240hz](https://github.com/8k240hz)
 
 **For issues:** Use GitHub Issues tab
